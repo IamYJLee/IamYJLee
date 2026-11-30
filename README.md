@@ -9,10 +9,11 @@
 
 ## Summary of Recent Activity
 <!--START_SECTION:activity_summary-->
+- Commented on issue #4045 in `OWASP/mastg`: Concerns about iOS Identifier Renaming and Apple's App Review Guidelines.
+- Commented on issue #126 in `llvm/llvm-wgs`: Add November 2026 materials, agenda, and minutes.
+- Opened or updated issue #4045 in `OWASP/mastg`: Concerns about iOS Identifier Renaming and Apple's App Review Guidelines.
 - Commented on issue #124 in `llvm/llvm-wgs`: [fusa-qual-wg] Carrying feedback from Xen Fusa WG into LLVM.
 - Reviewed PR #124 in `llvm/llvm-wgs`: [fusa-qual-wg] Carrying feedback from Xen Fusa WG into LLVM.
-- Reviewed PR #124 in `llvm/llvm-wgs`: [fusa-qual-wg] Carrying feedback from Xen Fusa WG into LLVM.
-- Opened or updated issue #197 in `open-obfuscator/o-mvll`: [Discussion] Code Obfuscation vs. AI Reverse Engineering.
 <!--END_SECTION:activity_summary-->
 
 ## Recent Activity

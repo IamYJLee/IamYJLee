@@ -9,11 +9,11 @@
 
 ## Summary of Recent Activity
 <!--START_SECTION:activity_summary-->
+- Opened or updated PR #1 in `pgarba/kraftwerk`: Fix Studio lifting on Apple Silicon by initializing the LLVM X86 backend.
 - Commented on issue #4045 in `OWASP/mastg`: Concerns about iOS Identifier Renaming and Apple's App Review Guidelines.
 - Commented on issue #126 in `llvm/llvm-wgs`: Add November 2026 materials, agenda, and minutes.
 - Opened or updated issue #4045 in `OWASP/mastg`: Concerns about iOS Identifier Renaming and Apple's App Review Guidelines.
 - Commented on issue #124 in `llvm/llvm-wgs`: [fusa-qual-wg] Carrying feedback from Xen Fusa WG into LLVM.
-- Reviewed PR #124 in `llvm/llvm-wgs`: [fusa-qual-wg] Carrying feedback from Xen Fusa WG into LLVM.
 <!--END_SECTION:activity_summary-->
 
 ## Recent Activity
